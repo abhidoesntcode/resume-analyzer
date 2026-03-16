@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyzing... | Smart Resume Engine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+    <meta http-equiv="refresh" content="4;url=dashboard.html">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .bg-mesh {
+            background-color: #0f172a;
+            background-image: radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%), radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 0.5) 0, transparent 50%);
+        }
+
+        /* Laser Scanner Animation */
+        @keyframes scan {
+            0% {
+                top: 0%;
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            90% {
+                opacity: 1;
+            }
+
+            100% {
+                top: 100%;
+                opacity: 0;
+            }
+        }
+
+        .laser {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #3b82f6;
+            box-shadow: 0 0 15px 5px rgba(59, 130, 246, 0.5);
+            animation: scan 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+    </style>
+    <script>if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light');</script>
+    <script src="theme.js"></script>
+</head>
+
+<body class="bg-mesh min-h-screen text-slate-200 flex items-center justify-center">
+
+    <div
+        class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl p-12 flex flex-col items-center w-full max-w-md shadow-2xl">
+
+        <div class="relative w-24 h-32 border-2 border-slate-600 rounded-lg mb-8 overflow-hidden bg-white/5">
+            <div class="absolute inset-4 space-y-3">
+                <div class="h-1.5 bg-slate-500 rounded w-3/4"></div>
+                <div class="h-1.5 bg-slate-500 rounded w-full"></div>
+                <div class="h-1.5 bg-slate-500 rounded w-5/6"></div>
+                <div class="h-1.5 bg-slate-500 rounded w-full mt-4"></div>
+                <div class="h-1.5 bg-slate-500 rounded w-1/2"></div>
+            </div>
+            <div class="laser z-10"></div>
+        </div>
+
+        <h2 class="text-2xl font-semibold text-white mb-2">Analyzing Profile</h2>
+
+        <div class="w-full bg-black/40 rounded-xl p-4 mt-4 border border-white/5 font-mono text-xs text-blue-400">
+            <p class="animate-pulse">> Extracting entities...</p>
+            <p class="opacity-70 mt-1">> Comparing with JD schema...</p>
+            <p class="opacity-50 mt-1">> Calculating ATS score...</p>
+        </div>
+    </div>
+
+</body>
+
+</html>

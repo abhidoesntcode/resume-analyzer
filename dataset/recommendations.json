@@ -1,0 +1,497 @@
+{
+  "docker": {
+    "course": "Docker for Developers",
+    "project": "Containerize a full stack web application using Docker",
+    "resource": "Learn containerization, Docker images, and orchestration"
+  },
+  "aws": {
+    "course": "AWS Cloud Practitioner",
+    "project": "Deploy a machine learning model on AWS EC2",
+    "resource": "Learn AWS cloud services and deployment"
+  },
+  "tensorflow": {
+    "course": "Deep Learning with TensorFlow",
+    "project": "Build an image classification model using CNN",
+    "resource": "Understand neural networks and deep learning"
+  },
+  "react": {
+    "course": "React Frontend Development",
+    "project": "Build a responsive portfolio website",
+    "resource": "Learn modern frontend frameworks"
+  },
+  "python": {
+    "course": "Complete Python Bootcamp",
+    "project": "Build a web scraper and data analysis tool",
+    "resource": "Official Python documentation and PEP 8 guidelines"
+  },
+  "java": {
+    "course": "Java Programming Masterclass",
+    "project": "Develop a multi-threaded banking system",
+    "resource": "Java API documentation and design patterns"
+  },
+  "c++": {
+    "course": "C++ Tutorial for Beginners",
+    "project": "Create a high-performance game engine component",
+    "resource": "CppReference.com and STL documentation"
+  },
+  "machine learning": {
+    "course": "Machine Learning by Andrew Ng",
+    "project": "Implement a house price prediction model",
+    "resource": "Scikit-learn documentation and Kaggle datasets"
+  },
+  "deep learning": {
+    "course": "Deep Learning Specialization",
+    "project": "Build a neural network for facial recognition",
+    "resource": "DeepLearning.ai resources and PyTorch forums"
+  },
+  "data science": {
+    "course": "Data Science Professional Certificate",
+    "project": "Perform exploratory data analysis on a dataset",
+    "resource": "Towards Data Science and KDNuggets"
+  },
+  "nlp": {
+    "course": "Natural Language Processing Specialization",
+    "project": "Build a sentiment analysis tool for social media",
+    "resource": "NLTK and spaCy documentation"
+  },
+  "computer vision": {
+    "course": "Computer Vision Nanodegree",
+    "project": "Object detection using YOLO and OpenCV",
+    "resource": "CVPR papers and PyImageSearch"
+  },
+  "pytorch": {
+    "course": "PyTorch for Deep Learning",
+    "project": "Implement a Generative Adversarial Network (GAN)",
+    "resource": "Official PyTorch tutorials"
+  },
+  "scikit-learn": {
+    "course": "Machine Learning with Scikit-Learn",
+    "project": "Build a customer segmentation model with K-Means",
+    "resource": "Scikit-learn User Guide"
+  },
+  "pandas": {
+    "course": "Data Analysis with Pandas",
+    "project": "Analyze financial market data using Pandas",
+    "resource": "Pandas documentation and cheat sheets"
+  },
+  "numpy": {
+    "course": "NumPy for Scientific Computing",
+    "project": "Implement matrix multiplication algorithms",
+    "resource": "NumPy.org tutorials"
+  },
+  "sql": {
+    "course": "The Complete SQL Bootcamp",
+    "project": "Design and query a complex retail database",
+    "resource": "W3Schools SQL and PostgreSQL documentation"
+  },
+  "mongodb": {
+    "course": "MongoDB University: M001",
+    "project": "Build a NoSQL database for a social media app",
+    "resource": "MongoDB manual and aggregation framework docs"
+  },
+  "kubernetes": {
+    "course": "Kubernetes for Developers",
+    "project": "Deploy a microservices cluster on GKE",
+    "resource": "Kubernetes.io documentation and Helm charts"
+  },
+  "azure": {
+    "course": "Azure Fundamentals (AZ-900)",
+    "project": "Build a serverless backend using Azure Functions",
+    "resource": "Microsoft Learn and Azure documentation"
+  },
+  "gcp": {
+    "course": "Google Cloud Associate Engineer",
+    "project": "Analyze big data using BigQuery and Dataflow",
+    "resource": "GCP Cloud training architecture center"
+  },
+  "html": {
+    "course": "HTML5 and CSS3 for Beginners",
+    "project": "Create a semantic landing page for a business",
+    "resource": "MDN Web Docs and W3C standards"
+  },
+  "css": {
+    "course": "Advanced CSS and Sass",
+    "project": "Build a complex grid and flexbox layout",
+    "resource": "CSS-Tricks and Flexbox Froggy"
+  },
+  "javascript": {
+    "course": "The Complete JavaScript Course",
+    "project": "Develop a real-time weather application",
+    "resource": "Eloquent JavaScript and You Don't Know JS"
+  },
+  "nodejs": {
+    "course": "Node.js Developer Course",
+    "project": "Build a secure REST API with Express",
+    "resource": "Node.js official docs and NPM registry"
+  },
+  "django": {
+    "course": "Django for Everybody",
+    "project": "Build an e-commerce platform with Django",
+    "resource": "Django Project documentation"
+  },
+  "flask": {
+    "course": "Flask Web Development",
+    "project": "Create a lightweight blog with Flask and SQLite",
+    "resource": "Pallets Projects Flask documentation"
+  },
+  "git": {
+    "course": "Git Complete: The definitive guide",
+    "project": "Manage a collaborative open-source project",
+    "resource": "Git-scm.com and Pro Git book"
+  },
+  "linux": {
+    "course": "Linux Administration Bootcamp",
+    "project": "Automate system monitoring with Bash scripts",
+    "resource": "Linux Documentation Project"
+  },
+  "power bi": {
+    "course": "Power BI Desktop for Business Intelligence",
+    "project": "Create an interactive sales dashboard",
+    "resource": "Microsoft Power BI documentation"
+  },
+  "tableau": {
+    "course": "Tableau 2022 A-Z",
+    "project": "Visualize global healthcare trends with Tableau",
+    "resource": "Tableau Public and training videos"
+  },
+  "excel": {
+    "course": "Excel Skills for Business",
+    "project": "Build a complex financial model with macros",
+    "resource": "Microsoft Excel support and VBA guides"
+  },
+  "statistics": {
+    "course": "Statistics with Python Specialty",
+    "project": "Conduct hypothesis testing on user behavior data",
+    "resource": "Khan Academy Statistics and Probability"
+  },
+  "data visualization": {
+    "course": "Data Visualization with D3.js",
+    "project": "Build an interactive network graph",
+    "resource": "Information Is Beautiful and D3.js gallery"
+  },
+  "go": {
+    "course": "The Go Programming Language",
+    "project": "Build a high-concurrency URL shortener",
+    "resource": "Golang.org and Go by Example"
+  },
+  "rust": {
+    "course": "The Rust Programming Language",
+    "project": "Develop a safe memory management library",
+    "resource": "The Rust Book and Rustlings"
+  },
+  "typescript": {
+    "course": "TypeScript Masterclass",
+    "project": "Convert a large JS project to TypeScript",
+    "resource": "TypeScript Handbook"
+  },
+  "r": {
+    "course": "R Programming for Data Science",
+    "project": "Perform genomic data analysis using Bioconductor",
+    "resource": "CRAN and Swirl"
+  },
+  "postgresql": {
+    "course": "PostgreSQL for Everybody",
+    "project": "Optimize database performance for high traffic",
+    "resource": "PostgreSQL Wiki and documentation"
+  },
+  "redis": {
+    "course": "Redis University",
+    "project": "Implement a distributed caching system",
+    "resource": "Redis.io documentation"
+  },
+  "elasticsearch": {
+    "course": "Elasticstack: Logstash, Kibana",
+    "project": "Build a full-text search engine for products",
+    "resource": "Elastic.co guide"
+  },
+  "spark": {
+    "course": "Apache Spark with Scala/Python",
+    "project": "Process large-scale log files in real-time",
+    "resource": "Spark project documentation"
+  },
+  "hadoop": {
+    "course": "Big Data with Hadoop",
+    "project": "Build a MapReduce pipeline for text mining",
+    "resource": "Apache Hadoop Wiki"
+  },
+  "airflow": {
+    "course": "Data Orchestration with Airflow",
+    "project": "Manage complex ETL pipelines for a data warehouse",
+    "resource": "Apache Airflow documentation"
+  },
+  "kafka": {
+    "course": "Kafka Streams for Developers",
+    "project": "Build a real-time event streaming system",
+    "resource": "Confluent Developer and Kafka docs"
+  },
+  "terraform": {
+    "course": "Terraform for Infrastructure as Code",
+    "project": "Automate cloud infrastructure across multi-cloud",
+    "resource": "HashiCorp Learn"
+  },
+  "ansible": {
+    "course": "Ansible for Configuration Management",
+    "project": "Automate server deployment and configuration",
+    "resource": "Ansible documentation"
+  },
+  "jenkins": {
+    "course": "Jenkins: The Definitive Guide",
+    "project": "Build a robust CI/CD pipeline for a Java app",
+    "resource": "Jenkins.io user guide"
+  },
+  "ci/cd": {
+    "course": "Continuous Integration and Deployment",
+    "project": "Implement automated testing and staging envs",
+    "resource": "GitLab CI/CD and GitHub Actions docs"
+  },
+  "graphql": {
+    "course": "The Modern GraphQL Bootcamp",
+    "project": "Build a unified API layer for microservices with Apollo",
+    "resource": "GraphQL.org"
+  },
+  "microservices": {
+    "course": "Microservices with Spring Cloud",
+    "project": "Design a scalable e-commerce architecture",
+    "resource": "Microservices.io and Fowler's blog"
+  },
+  "oauth": {
+    "course": "OAuth 2.0 and OpenID Connect",
+    "project": "Secure an application using Google/GitHub login",
+    "resource": "OAuth.net"
+  },
+  "jwt": {
+    "course": "JSON Web Token (JWT) Security",
+    "project": "Implement stateless authentication in a Node app",
+    "resource": "JWT.io"
+  },
+  "opencv": {
+    "course": "Introduction to OpenCV",
+    "project": "Build an automated lane following system",
+    "resource": "OpenCV.org tutorials"
+  },
+  "bert": {
+    "course": "BERT and Transformers in NLP",
+    "project": "Build a Question Answering system using BERT",
+    "resource": "Hugging Face Course"
+  },
+  "gpt models": {
+    "course": "Generative AI with GPT Models",
+    "project": "Create a personalized AI content generator",
+    "resource": "OpenAI API documentation"
+  },
+  "keras": {
+    "course": "Keras for Deep Learning",
+    "project": "Build a movie recommendation system",
+    "resource": "Keras.io documentation"
+  },
+  "xgboost": {
+    "course": "XGBoost for Gradient Boosting",
+    "project": "Predict credit card default with high accuracy",
+    "resource": "XGBoost documentation"
+  },
+  "scipy": {
+    "course": "Scientific Computing with SciPy",
+    "project": "Optimize signal processing filters",
+    "resource": "SciPy.org documentation"
+  },
+  "matplotlib": {
+    "course": "Custom Data Visualization with Matplotlib",
+    "project": "Create publication-quality scientific charts",
+    "resource": "Matplotlib tutorial gallery"
+  },
+  "seaborn": {
+    "course": "Statistical Data Visualization with Seaborn",
+    "project": "Analyze multivariate trends in social data",
+    "resource": "Seaborn.pydata.org"
+  },
+  "plotly": {
+    "course": "Interactive Dashboards with Plotly",
+    "project": "Build dynamic financial visualization dashboards",
+    "resource": "Plotly Graphing Libraries"
+  },
+  "nextjs": {
+    "course": "Next.js 13 Full Course",
+    "project": "Build a server-side rendered news portal",
+    "resource": "Nextjs.org docs"
+  },
+  "angular": {
+    "course": "Angular - The Complete Guide",
+    "project": "Develop a complex enterprise dashboard",
+    "resource": "Angular.io documentation"
+  },
+  "vue": {
+    "course": "Vue.js 3 Masterclass",
+    "project": "Build a real-time collaborative task manager",
+    "resource": "Vuejs.org guide"
+  },
+  "spring boot": {
+    "course": "Spring Boot Developer Course",
+    "project": "Develop a microservices-based online bookstore",
+    "resource": "Spring.io guides"
+  },
+  "fastapi": {
+    "course": "Modern API Development with FastAPI",
+    "project": "Build an AI model serving API",
+    "resource": "FastAPI documentation"
+  },
+  "pyspark": {
+    "course": "Big Data with PySpark",
+    "project": "Perform ETL on 1TB of log data",
+    "resource": "Apache Spark documentation"
+  },
+  "snowflake": {
+    "course": "Snowflake Cloud Data Warehouse",
+    "project": "Build a modern data architecture with Snowflake",
+    "resource": "Snowflake documentation"
+  },
+  "cybersecurity": {
+    "course": "Introduction to Cybersecurity",
+    "project": "Conduct a penetration test on a dummy app",
+    "resource": "Cybrary and TryHackMe"
+  },
+  "ethical hacking": {
+    "course": "Practical Ethical Hacking",
+    "project": "Identify vulnerabilities in a network using Nmap",
+    "resource": "OWASP Top 10 and Bugcrowd University"
+  },
+  "penetration testing": {
+    "course": "Advanced Penetration Testing",
+    "project": "Exploit a buffer overflow vulnerability",
+    "resource": "Metasploit Unleashed"
+  },
+  "flutter": {
+    "course": "Flutter & Dart - The Complete Guide",
+    "project": "Build a real-time chat app for iOS and Android",
+    "resource": "Flutter.dev documentation"
+  },
+  "react native": {
+    "course": "React Native - The Practical Guide",
+    "project": "Develop a cross-platform food delivery app",
+    "resource": "React Native official docs"
+  },
+  "unity": {
+    "course": "Unity Game Development Course",
+    "project": "Create a 3D isometric shooter game",
+    "resource": "Unity Learn and Brackeys"
+  },
+  "unreal engine": {
+    "course": "Unreal Engine C++ Developer",
+    "project": "Develop an RPG with complex AI agents",
+    "resource": "Unreal Engine documentation"
+  },
+  "embedded systems": {
+    "course": "Embedded Systems Essentials",
+    "project": "Program a microcontroller to control an LCD",
+    "resource": "ARM Education and EdX"
+  },
+  "iot": {
+    "course": "IoT Fundamentals",
+    "project": "Build a smart home monitoring system with ESP32",
+    "resource": "Arduino Hub and MQTT.org"
+  },
+  "blockchain": {
+    "course": "Blockchain Specialization",
+    "project": "Develop a decentralized voting app on Ethereum",
+    "resource": "Solidity docs and CryptoZombies"
+  },
+  "solidity": {
+    "course": "Ethereum and Solidity Guide",
+    "project": "Write a smart contract for an NFT marketplace",
+    "resource": "OpenZeppelin and Solidity Docs"
+  },
+  "quantum computing": {
+    "course": "Quantum Computing for Everyone",
+    "project": "Run a quantum circuit on IBM Q Experience",
+    "resource": "Qiskit.org and Microsoft Quantum"
+  },
+  "ui/ux design": {
+    "course": "Google UX Design Professional Certificate",
+    "project": "Design a user insurance app in Figma",
+    "resource": "Nielsen Norman Group and Behance"
+  },
+  "figma": {
+    "course": "Learn Figma - UI/UX Design Essential",
+    "project": "Create a high-fidelity prototype for a SaaS tool",
+    "resource": "Figma community and tutorials"
+  },
+  "robotics": {
+    "course": "Robotics Specialization",
+    "project": "Build a self-navigating robot using ROS",
+    "resource": "ROS.org and Robotics Courseware"
+  },
+  "ros": {
+    "course": "ROS For Beginners",
+    "project": "Implement SLAM on a simulated mobile robot",
+    "resource": "The Construct Sim"
+  },
+  "site reliability engineering": {
+    "course": "SRE Foundation",
+    "project": "Setup an automated incident response system",
+    "resource": "Google SRE Book"
+  },
+  "scrum": {
+    "course": "Scrum Master Certification",
+    "project": "Lead an agile team for a 2-week sprint",
+    "resource": "Scrum.org and Agile Manifesto"
+  },
+  "business analysis": {
+    "course": "Business Analysis Foundations",
+    "project": "Conduct a gap analysis for a digital product",
+    "resource": "IIBA and BABOK Guide"
+  },
+  "swift": {
+    "course": "iOS & Swift - The Complete Bootcamp",
+    "project": "Build a native iPhone weather application",
+    "resource": "Apple Developer Documentation"
+  },
+  "kotlin": {
+    "course": "Android Kotlin Development Masterclass",
+    "project": "Create a modern Android app with Jetpack Compose",
+    "resource": "Android Developers portal"
+  },
+  "dart": {
+    "course": "Dart Programming Language Tutorial",
+    "project": "Write a CLI tool for file batch processing",
+    "resource": "Dart.dev"
+  },
+  "elixir": {
+    "course": "Elixir & Phoenix Real-time Web",
+    "project": "Develop a real-time social feed with Phoenix",
+    "resource": "Elixir School"
+  },
+  "scala": {
+    "course": "Functional Programming in Scala",
+    "project": "Build a data processing pipeline with Akka",
+    "resource": "Scala-lang.org"
+  },
+  "julia": {
+    "course": "Julia for Data Science",
+    "project": "Perform high-performance scientific simulations",
+    "resource": "JuliaLang.org"
+  },
+  "assembly": {
+    "course": "X86 Assembly Language Programming",
+    "project": "Write a basic bootloader from scratch",
+    "resource": "OSDev Wiki"
+  },
+  "prompt engineering": {
+    "course": "Generative AI: Prompt Engineering",
+    "project": "Optimize LLM outputs for creative writing",
+    "resource": "OpenAI Best Practices"
+  },
+  "langchain": {
+    "course": "Building LLM Apps with LangChain",
+    "project": "Create a RAG system for local PDF analysis",
+    "resource": "LangChain documentation"
+  },
+  "vector databases": {
+    "course": "Vector Search and Vector Databases",
+    "project": "Implement a semantic search engine using Pinecone",
+    "resource": "Pinecone Learning Center"
+  },
+  "huggingface": {
+    "course": "NLP with Hugging Face Transformers",
+    "project": "Fine-tune a BERT model for niche sentiment",
+    "resource": "Hugging Face Course"
+  }
+}
