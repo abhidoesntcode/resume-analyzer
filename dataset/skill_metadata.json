@@ -1,0 +1,438 @@
+{
+  "_comment": "skill_metadata.json \u00e2\u20ac\u201d Controls extraction precision for broad/ambiguous skills.",
+  "_format": "{ skill_canonical: { type: specific|broad, requires_context: bool, context_terms: [...] } }",
+  "cloud": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "aws",
+      "azure",
+      "gcp",
+      "google cloud",
+      "amazon web services",
+      "docker",
+      "kubernetes",
+      "terraform",
+      "serverless",
+      "ec2",
+      "s3",
+      "lambda",
+      "deployment",
+      "infrastructure",
+      "cloud-native",
+      "cloud computing",
+      "cloud"
+    ]
+  },
+  "ai": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "machine learning",
+      "deep learning",
+      "neural network",
+      "nlp",
+      "computer vision",
+      "llm",
+      "reinforcement learning",
+      "generative",
+      "transformers",
+      "pytorch",
+      "tensorflow",
+      "model training",
+      "chatbot",
+      "large language",
+      "ai/ml",
+      "ai"
+    ]
+  },
+  "cloud computing": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "aws",
+      "azure",
+      "gcp",
+      "google cloud",
+      "amazon web services",
+      "docker",
+      "kubernetes",
+      "terraform",
+      "serverless",
+      "cloudformation",
+      "ec2",
+      "s3",
+      "lambda",
+      "deployment",
+      "infrastructure",
+      "cloud-native",
+      "cloud computing"
+    ]
+  },
+  "artificial intelligence": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "data analysis": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "pandas",
+      "numpy",
+      "statistics",
+      "eda",
+      "exploratory",
+      "visualization",
+      "matplotlib",
+      "seaborn",
+      "plotly",
+      "dataset",
+      "dataframe",
+      "regression",
+      "correlation",
+      "hypothesis",
+      "data analysis"
+    ]
+  },
+  "machine learning": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "deep learning": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "security": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "cybersecurity",
+      "penetration testing",
+      "encryption",
+      "firewall",
+      "vulnerability",
+      "owasp",
+      "authentication",
+      "authorization",
+      "ssl",
+      "tls",
+      "network security",
+      "oauth",
+      "jwt",
+      "iam",
+      "security"
+    ]
+  },
+  "automation": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "ci/cd",
+      "jenkins",
+      "ansible",
+      "terraform",
+      "github actions",
+      "scripting",
+      "bash",
+      "python",
+      "selenium",
+      "pytest",
+      "pipeline",
+      "deployment",
+      "devops",
+      "automation"
+    ]
+  },
+  "testing": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "unit test",
+      "integration test",
+      "pytest",
+      "jest",
+      "selenium",
+      "test automation",
+      "tdd",
+      "bdd",
+      "coverage",
+      "mocking",
+      "qa",
+      "quality assurance",
+      "testing"
+    ]
+  },
+  "database": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "sql",
+      "postgresql",
+      "mysql",
+      "mongodb",
+      "redis",
+      "sqlite",
+      "nosql",
+      "orm",
+      "schema",
+      "query",
+      "indexing",
+      "normalization",
+      "replication",
+      "sharding",
+      "database"
+    ]
+  },
+  "api": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "rest",
+      "restful",
+      "graphql",
+      "http",
+      "endpoint",
+      "swagger",
+      "openapi",
+      "webhook",
+      "grpc",
+      "json",
+      "xml",
+      "authentication",
+      "rate limiting",
+      "api"
+    ]
+  },
+  "optimization": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "performance",
+      "latency",
+      "throughput",
+      "caching",
+      "indexing",
+      "profiling",
+      "memory",
+      "cpu",
+      "database",
+      "query optimization",
+      "load balancing",
+      "scalability",
+      "optimization"
+    ]
+  },
+  "deployment": {
+    "type": "broad",
+    "requires_context": true,
+    "context_terms": [
+      "docker",
+      "kubernetes",
+      "aws",
+      "gcp",
+      "azure",
+      "ci/cd",
+      "heroku",
+      "vercel",
+      "nginx",
+      "apache",
+      "linux",
+      "server",
+      "pipeline",
+      "github actions",
+      "deployment"
+    ]
+  },
+  "python": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "javascript": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "typescript": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "java": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "c++": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "golang": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "rust": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "react": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "angular": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "vue": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "nextjs": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "django": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "flask": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "fastapi": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "nodejs": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "express": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "postgresql": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "mysql": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "mongodb": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "redis": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "docker": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "kubernetes": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "tensorflow": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "pytorch": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "scikit-learn": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "pandas": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "numpy": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "opencv": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "bert": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "llm": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "langchain": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "aws": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "azure": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "gcp": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "terraform": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "jenkins": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "git": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "linux": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "spark": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "kafka": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "airflow": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "microservices": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "graphql": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "rest api": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "natural language processing": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "computer vision": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "data science": {
+    "type": "specific",
+    "requires_context": false
+  },
+  "data engineering": {
+    "type": "specific",
+    "requires_context": false
+  }
+}

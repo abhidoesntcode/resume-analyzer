@@ -1,322 +1,546 @@
 {
   "machine_learning": [
-    "House Price Prediction using Machine Learning",
-    "Fraud Detection System for Credit Cards",
-    "Movie Recommendation System using Collaborative Filtering",
-    "Customer Churn Prediction for Telecom Industry",
-    "Loan Approval Prediction Model",
-    "Titanic Survival Prediction - Kaggle Competition",
-    "Medical Diagnostic System for Heart Disease",
-    "Stock Price Forecasting using LSTM",
-    "Air Quality Prediction System",
-    "Employee Attrition Prediction",
-    "Sales Prediction using XGBoost",
-    "Uber Demand Prediction",
-    "Social Media Sentiment Trend Analysis",
-    "Recommender System for E-commerce"
+    {
+      "title": "House Price Prediction using Machine Learning",
+      "skills": ["python", "scikit-learn", "regression", "feature engineering", "pandas", "numpy"],
+      "description": "Build a model to predict house prices using regression and feature engineering on real estate data."
+    },
+    {
+      "title": "Fraud Detection System for Credit Cards",
+      "skills": ["machine learning", "anomaly detection", "xgboost", "python", "imbalanced data", "scikit-learn"],
+      "description": "Develop a fraud detection pipeline using XGBoost and anomaly detection to flag suspicious transactions."
+    },
+    {
+      "title": "Movie Recommendation System using Collaborative Filtering",
+      "skills": ["machine learning", "collaborative filtering", "matrix factorization", "python", "scikit-learn"],
+      "description": "Build a recommendation engine using collaborative filtering and matrix factorization on movie ratings."
+    },
+    {
+      "title": "Customer Churn Prediction for Telecom",
+      "skills": ["machine learning", "classification", "xgboost", "pandas", "scikit-learn", "python"],
+      "description": "Predict customer churn using classification models and customer behavior data."
+    },
+    {
+      "title": "Stock Price Forecasting using LSTM",
+      "skills": ["deep learning", "lstm", "time series", "tensorflow", "python"],
+      "description": "Forecast stock prices using LSTM recurrent neural networks with historical data."
+    },
+    {
+      "title": "Medical Diagnostic System for Heart Disease",
+      "skills": ["machine learning", "healthcare", "classification", "scikit-learn", "python"],
+      "description": "Classify heart disease risk using clinical features and machine learning classification."
+    },
+    {
+      "title": "Employee Attrition Prediction",
+      "skills": ["machine learning", "hr analytics", "python", "scikit-learn", "feature engineering"],
+      "description": "Predict employee attrition risk using HR datasets and classification models."
+    },
+    {
+      "title": "Uber Demand Prediction",
+      "skills": ["machine learning", "time series", "gradient boosting", "pandas", "python"],
+      "description": "Predict surge demand for ride-hailing using spatiotemporal data and gradient boosting."
+    },
+    {
+      "title": "Sales Prediction using XGBoost",
+      "skills": ["xgboost", "machine learning", "regression", "python", "pandas"],
+      "description": "Predict future sales volume using XGBoost and structured retail datasets."
+    },
+    {
+      "title": "Air Quality Prediction System",
+      "skills": ["machine learning", "time series", "python", "scikit-learn", "pandas"],
+      "description": "Forecast air quality index using environmental sensors and time-series ML models."
+    }
   ],
   "data_science": [
-    "Sales Data Analysis and Forecasting Dashboard",
-    "Customer Segmentation using K-Means Clustering",
-    "Stock Price Prediction Model with Technical Indicators",
-    "Interactive COVID-19 Data Visualization Dashboard",
-    "Amazon Product Review Sentiment Analysis",
-    "Exploratory Data Analysis on Movie Datasets",
-    "Market Basket Analysis for Retail",
-    "Global Warming Trends Analysis",
-    "IPL Outcome Prediction and Insights",
-    "Supply Chain Optimization Analytics",
-    "Bank Transaction Anomaly Detection",
-    "Flight Delay Prediction System",
-    "Mental Health Analysis through Social Data",
-    "Crime Rate Prediction for Smart Cities"
+    {
+      "title": "Sales Data Analysis and Forecasting Dashboard",
+      "skills": ["data analysis", "pandas", "matplotlib", "tableau", "python", "statistics"],
+      "description": "Analyze historical sales data and build interactive forecasting dashboards."
+    },
+    {
+      "title": "Customer Segmentation using K-Means Clustering",
+      "skills": ["clustering", "scikit-learn", "pandas", "python", "data visualization"],
+      "description": "Segment customers by purchasing behavior using K-Means clustering and visualization."
+    },
+    {
+      "title": "Exploratory Data Analysis on Movie Datasets",
+      "skills": ["eda", "pandas", "seaborn", "matplotlib", "python", "statistics"],
+      "description": "Perform comprehensive EDA on movie datasets to uncover trends and correlations."
+    },
+    {
+      "title": "Interactive COVID-19 Visualization Dashboard",
+      "skills": ["data visualization", "plotly", "pandas", "python", "tableau"],
+      "description": "Build an interactive dashboard to visualize COVID-19 spread using Plotly and Pandas."
+    },
+    {
+      "title": "IPL Outcome Prediction and Insights",
+      "skills": ["data science", "statistics", "pandas", "scikit-learn", "python"],
+      "description": "Predict IPL match outcomes using historical data and statistical models."
+    },
+    {
+      "title": "Market Basket Analysis for Retail",
+      "skills": ["association rules", "mlxtend", "data mining", "python", "pandas"],
+      "description": "Discover product associations using market basket analysis and Apriori algorithm."
+    },
+    {
+      "title": "Supply Chain Optimization Analytics",
+      "skills": ["data analysis", "optimization", "python", "pandas", "statistics"],
+      "description": "Analyze supply chain bottlenecks and optimize delivery using data-driven approaches."
+    },
+    {
+      "title": "Crime Rate Prediction for Smart Cities",
+      "skills": ["predictive modeling", "gis", "scikit-learn", "pandas", "python"],
+      "description": "Forecast crime rates using geospatial features and machine learning prediction models."
+    }
   ],
   "web_development": [
-    "Full Stack Blog Website with CMS",
-    "E-commerce Platform with Payment Integration",
-    "Real-time Chat App using WebSockets",
-    "Personal Portfolio with Dynamic Projects",
-    "Task Management System with Kanban Board",
-    "Social Media Dashboard with Analytics",
-    "Online Learning Management System",
-    "Real-time Weather Dashboard",
-    "Job Portal with ATS Integration",
-    "Recipe Search Engine with Nutritional Data",
-    "Fitness Tracker with Workout Logging",
-    "Markdown Editor with Live Preview",
-    "Inventory Management for Multi-tenant",
-    "Real Estate Listing Portal"
+    {
+      "title": "Full Stack Blog Website with CMS",
+      "skills": ["react", "nodejs", "mongodb", "express", "javascript", "rest api"],
+      "description": "Build a full-stack blogging platform with a custom CMS using React and Node.js."
+    },
+    {
+      "title": "E-commerce Platform with Payment Integration",
+      "skills": ["react", "nextjs", "nodejs", "stripe", "postgresql", "typescript"],
+      "description": "Develop a full-featured e-commerce site with cart, checkout, and payment gateway."
+    },
+    {
+      "title": "Real-time Chat App using WebSockets",
+      "skills": ["nodejs", "web sockets", "react", "mongodb", "javascript", "socket.io"],
+      "description": "Build a real-time messaging app using WebSocket protocol and React frontend."
+    },
+    {
+      "title": "Task Management System with Kanban Board",
+      "skills": ["react", "drag and drop", "nodejs", "postgresql", "typescript"],
+      "description": "Build a Kanban-style task manager with drag-and-drop and team collaboration."
+    },
+    {
+      "title": "Job Portal with ATS Integration",
+      "skills": ["react", "nodejs", "postgresql", "rest api", "authentication"],
+      "description": "Full-stack job portal with applicant tracking system and resume parsing."
+    },
+    {
+      "title": "Social Media Dashboard with Analytics",
+      "skills": ["react", "chart.js", "nodejs", "rest api", "javascript"],
+      "description": "Build a social media management dashboard with real-time analytics and post scheduling."
+    },
+    {
+      "title": "Online Learning Management System",
+      "skills": ["react", "nodejs", "mongodb", "video streaming", "rest api"],
+      "description": "Develop an LMS with course management, video streaming, and progress tracking."
+    },
+    {
+      "title": "Real Estate Listing Portal",
+      "skills": ["nextjs", "typescript", "postgresql", "rest api", "react", "maps api"],
+      "description": "Build a real estate platform with map-based search and property listing management."
+    }
   ],
   "computer_vision": [
-    "Face recognition and Attendance System",
-    "Object Detection using YOLOv8 for Traffic Monitoring",
-    "Lane Detection for Autonomous Driving",
-    "Facial Expression Recognition for Emotion Analysis",
-    "Handwritten Digit Classification (MNIST)",
-    "Plant Disease Detection using CNN",
-    "Virtual Paint using Hand Gestures",
-    "Number Plate Recognition for Tolls",
-    "Social Distancing Violation Detector",
-    "OCR for Multi-language Documents",
-    "Pose Estimation for Yoga Guidance",
-    "3D Reconstruction from 2D Images",
-    "Satellite Image Analysis for Urban Planning",
-    "Face Swapping using GANs"
+    {
+      "title": "Object Detection using YOLOv8 for Traffic Monitoring",
+      "skills": ["yolo", "computer vision", "opencv", "object detection", "pytorch", "python"],
+      "description": "Deploy YOLOv8 for real-time vehicle and pedestrian detection in traffic camera feeds."
+    },
+    {
+      "title": "Face Recognition and Attendance System",
+      "skills": ["face recognition", "opencv", "computer vision", "python", "deep learning"],
+      "description": "Build an automated attendance tracker using face detection and recognition models."
+    },
+    {
+      "title": "Plant Disease Detection using CNN",
+      "skills": ["cnn", "image classification", "pytorch", "opencv", "computer vision", "python"],
+      "description": "Classify plant diseases from leaf images using convolutional neural networks."
+    },
+    {
+      "title": "Lane Detection for Autonomous Driving",
+      "skills": ["computer vision", "opencv", "image processing", "python", "cnn"],
+      "description": "Detect road lanes using edge detection and deep learning for self-driving vehicles."
+    },
+    {
+      "title": "Facial Expression Recognition",
+      "skills": ["deep learning", "cnn", "opencv", "emotion recognition", "pytorch"],
+      "description": "Classify facial expressions into emotion categories using CNN models and OpenCV."
+    },
+    {
+      "title": "Number Plate Recognition for Tolls",
+      "skills": ["ocr", "computer vision", "opencv", "python", "image processing"],
+      "description": "Detect and read vehicle license plates using OCR and image segmentation."
+    },
+    {
+      "title": "3D Reconstruction from 2D Images",
+      "skills": ["computer vision", "stereo vision", "camera calibration", "opencv", "python"],
+      "description": "Reconstruct 3D structures from multiple 2D camera views using stereo vision algorithms."
+    },
+    {
+      "title": "Satellite Image Analysis for Urban Planning",
+      "skills": ["image segmentation", "deep learning", "computer vision", "gis", "python"],
+      "description": "Segment urban features from satellite imagery using semantic segmentation models."
+    },
+    {
+      "title": "Virtual Paint using Hand Gestures",
+      "skills": ["opencv", "gesture recognition", "computer vision", "mediapipe", "python"],
+      "description": "Draw on screen in real time using hand gesture detection with MediaPipe and OpenCV."
+    },
+    {
+      "title": "Pose Estimation for Yoga Guidance",
+      "skills": ["pose estimation", "mediapipe", "opencv", "deep learning", "python"],
+      "description": "Detect human body pose to provide real-time yoga coaching feedback using pose estimation."
+    }
   ],
   "nlp": [
-    "Sentiment Analysis on Twitter Feed",
-    "Resume Parser and Ranking System",
-    "AI Chatbot for Customer Support",
-    "Text Summarizer for Legal Documents",
-    "Spam Filter using Transformer Models",
-    "Machine Translation for Local Languages",
-    "Fake News Detection and Verification",
-    "Automated FAQ Generation from Docs",
-    "NER for Medical Prescriptions",
-    "Autocompletion for Code Editors",
-    "Voice Assistant for Smart Homes",
-    "Plagiarism Detection System",
-    "Question Answering System on WikiData",
-    "Language Identification Tool"
+    {
+      "title": "Sentiment Analysis on Twitter Feed",
+      "skills": ["nlp", "sentiment analysis", "transformers", "bert", "python", "hugging face"],
+      "description": "Classify sentiment of real-time tweets using BERT-based transformer models."
+    },
+    {
+      "title": "AI Chatbot for Customer Support",
+      "skills": ["nlp", "rasa", "langchain", "python", "dialogue management", "transformers"],
+      "description": "Build an intent-aware customer support chatbot using LangChain or Rasa NLU."
+    },
+    {
+      "title": "Text Summarizer for Legal Documents",
+      "skills": ["nlp", "text summarization", "t5", "transformers", "hugging face", "python"],
+      "description": "Summarize lengthy legal documents using extractive and abstractive T5 models."
+    },
+    {
+      "title": "Resume Parser and Ranking System",
+      "skills": ["nlp", "ner", "spacy", "python", "text extraction", "classification"],
+      "description": "Parse resumes with NER to extract skills and rank them against job descriptions."
+    },
+    {
+      "title": "Fake News Detection and Verification",
+      "skills": ["nlp", "text classification", "bert", "python", "transformers"],
+      "description": "Detect misinformation using pre-trained BERT models and fact-checking pipelines."
+    },
+    {
+      "title": "NER for Medical Prescriptions",
+      "skills": ["ner", "spacy", "nlp", "medical nlp", "python", "transformers"],
+      "description": "Extract drug names, dosages, and conditions from clinical notes using NER."
+    },
+    {
+      "title": "Question Answering on WikiData",
+      "skills": ["nlp", "bert", "question answering", "hugging face", "python", "transformers"],
+      "description": "Build a QA system over Wikipedia data using fine-tuned BERT extractive QA."
+    },
+    {
+      "title": "Machine Translation for Local Languages",
+      "skills": ["nlp", "seq2seq", "transformers", "language modeling", "python"],
+      "description": "Train a sequence-to-sequence translation model for low-resource languages."
+    },
+    {
+      "title": "Spam Filter using Transformer Models",
+      "skills": ["nlp", "text classification", "transformers", "bert", "python"],
+      "description": "Classify spam emails using BERT fine-tuned on labeled email datasets."
+    },
+    {
+      "title": "Automated FAQ Generation from Documentation",
+      "skills": ["nlp", "question generation", "t5", "hugging face", "python"],
+      "description": "Automatically generate FAQ pairs from product documentation using T5 generation."
+    }
   ],
   "cloud_computing": [
-    "Serverless Image Processing Pipeline",
-    "Microservices on AWS Lambda and S3",
-    "High Availability Infrastructure on GCP",
-    "Hybrid Cloud Storage Solution",
-    "Cloud-native Monitoring with Prometheus",
-    "Scalable E-commerce on Azure",
-    "Static Site Hosting with CloudFront",
-    "Disaster Recovery Strategy on Multi-cloud",
-    "IAM Policy Auditor for Enterprise",
-    "Containerized Media Streaming Service",
-    "Big Data Analytics on Google BigQuery",
-    "Automatic Cloud Cost Optimizer",
-    "Serverless API on Vercel",
-    "Distributed DB on Snowflake"
+    {
+      "title": "Microservices on AWS Lambda and S3",
+      "skills": ["aws", "lambda", "s3", "serverless", "cloud computing", "python"],
+      "description": "Deploy serverless microservices using AWS Lambda with S3 triggers and event-driven design."
+    },
+    {
+      "title": "High Availability Infrastructure on GCP",
+      "skills": ["gcp", "google cloud", "kubernetes", "cloud architecture", "terraform"],
+      "description": "Design and deploy multi-zone high-availability infrastructure on Google Cloud Platform."
+    },
+    {
+      "title": "Serverless Image Processing Pipeline",
+      "skills": ["aws", "lambda", "s3", "serverless", "cloud computing", "python"],
+      "description": "Build an event-driven image resizing pipeline using AWS Lambda and S3."
+    },
+    {
+      "title": "IAM Policy Auditor for Enterprise",
+      "skills": ["aws", "iam", "cloud security", "python", "security audit"],
+      "description": "Automate IAM policy auditing to detect least-privilege violations in AWS accounts."
+    },
+    {
+      "title": "Hybrid Cloud Storage Solution",
+      "skills": ["azure", "aws", "multi-cloud", "cloud architecture", "terraform"],
+      "description": "Build a hybrid cloud storage solution syncing data between on-prem and cloud."
+    },
+    {
+      "title": "Cloud Cost Optimizer",
+      "skills": ["aws", "gcp", "azure", "cloud computing", "python", "automation"],
+      "description": "Analyze and optimize cloud spending across multiple providers using automation."
+    },
+    {
+      "title": "Scalable E-commerce on Azure",
+      "skills": ["azure", "kubernetes", "docker", "cloud computing", "azure devops"],
+      "description": "Build and deploy a scalable e-commerce platform on Azure with AKS and CI/CD."
+    },
+    {
+      "title": "Distributed DB on Snowflake",
+      "skills": ["snowflake", "cloud computing", "sql", "data warehouse", "cloud architecture"],
+      "description": "Design a data warehouse architecture on Snowflake for enterprise analytics."
+    }
   ],
   "data_engineering": [
-    "Real-time Stream Pipeline with Kafka",
-    "ETL Pipeline for Financial Data Warehouse",
-    "Hadoop Ecosystem for Log Processing",
-    "Snowflake Data Architecture for Analytics",
-    "Web Scraper and Data Cleaner Pipeline",
-    "Data Lakehouse Implementation",
-    "Distributed Web Crawler",
-    "Sensor Data Ingestion from IoT Hub",
-    "Data Quality framework for Enterprise",
-    "Audit Log Capture and Storage",
-    "GDPR Compliant Data Deletion Pipeline",
-    "Metadata Management System",
-    "Clickstream Analysis for E-commerce",
-    "Legacy Data Migration Strategy"
+    {
+      "title": "Real-time Stream Pipeline with Kafka",
+      "skills": ["kafka", "data engineering", "spark", "python", "stream processing"],
+      "description": "Build a real-time data streaming pipeline using Apache Kafka and Spark Streaming."
+    },
+    {
+      "title": "ETL Pipeline for Financial Data Warehouse",
+      "skills": ["etl", "airflow", "postgresql", "python", "data warehouse", "pandas"],
+      "description": "Design an ETL pipeline to load financial records into a data warehouse using Airflow."
+    },
+    {
+      "title": "Snowflake Data Architecture for Analytics",
+      "skills": ["snowflake", "data engineering", "etl", "dbt", "sql"],
+      "description": "Architect a Snowflake-based data platform with dbt transformations and BI integration."
+    },
+    {
+      "title": "Hadoop Ecosystem for Log Processing",
+      "skills": ["hadoop", "hive", "spark", "data engineering", "python"],
+      "description": "Process and analyze server logs at scale using Hadoop, Hive, and Spark."
+    },
+    {
+      "title": "Data Lakehouse Implementation",
+      "skills": ["databricks", "delta lake", "spark", "data engineering", "python"],
+      "description": "Build a modern data lakehouse on Databricks with Delta Lake for ACID compliance."
+    },
+    {
+      "title": "Sensor Data Ingestion from IoT Hub",
+      "skills": ["kafka", "iot", "data engineering", "python", "time series"],
+      "description": "Ingest and process IoT sensor data in real time using Kafka and streaming pipelines."
+    },
+    {
+      "title": "GDPR Compliant Data Deletion Pipeline",
+      "skills": ["data engineering", "etl", "python", "compliance", "postgresql"],
+      "description": "Build an automated data erasure pipeline to comply with GDPR right-to-be-forgotten."
+    },
+    {
+      "title": "Clickstream Analysis for E-commerce",
+      "skills": ["kafka", "spark", "data engineering", "python", "analytics"],
+      "description": "Capture and analyze user clickstream data in real time to optimize conversion funnels."
+    }
   ],
   "devops": [
-    "Automated CI/CD for Microservices",
-    "Infrastructure as Code with Terraform",
-    "Kubernetes Cluster Setup and Scaling",
-    "Ansible Playbooks for Server Config",
-    "Prometheus-Grafana Monitoring Stack",
-    "Blue-Green Deployment Strategy",
-    "Chaos Engineering on Production Cluster",
-    "Log Aggregation with ELK Stack",
-    "Secret Management with HashiCorp Vault",
-    "Docker Swarm Orchestration",
-    "GitHub Actions for Mono-repo",
-    "Server Patching Automation",
-    "Database Migration Automation",
-    "SSL/TLS Certificate Lifecycle Management"
+    {
+      "title": "Automated CI/CD Pipeline for Microservices",
+      "skills": ["ci/cd", "jenkins", "docker", "kubernetes", "github actions", "devops"],
+      "description": "Build automated build, test, and deploy pipelines for a microservices application."
+    },
+    {
+      "title": "Kubernetes Cluster Setup and Scaling",
+      "skills": ["kubernetes", "helm", "docker", "devops", "terraform"],
+      "description": "Deploy and manage a production Kubernetes cluster with HPA and rolling deployments."
+    },
+    {
+      "title": "Infrastructure as Code with Terraform",
+      "skills": ["terraform", "aws", "infrastructure as code", "devops", "ansible"],
+      "description": "Provision full cloud infrastructure declaratively using Terraform and AWS."
+    },
+    {
+      "title": "Prometheus-Grafana Monitoring Stack",
+      "skills": ["prometheus", "grafana", "devops", "monitoring", "kubernetes"],
+      "description": "Monitor application and infrastructure health with a Prometheus and Grafana stack."
+    },
+    {
+      "title": "Blue-Green Deployment Strategy",
+      "skills": ["kubernetes", "ci/cd", "devops", "docker", "nginx"],
+      "description": "Implement zero-downtime deployments using a blue-green strategy with Kubernetes."
+    },
+    {
+      "title": "GitHub Actions for Mono-repo",
+      "skills": ["github actions", "ci/cd", "devops", "docker", "python"],
+      "description": "Configure a complex GitHub Actions workflow for linting, testing, and deploying a mono-repo."
+    },
+    {
+      "title": "Secret Management with HashiCorp Vault",
+      "skills": ["vault", "devops", "kubernetes", "security", "python"],
+      "description": "Securely manage application secrets and credentials using HashiCorp Vault."
+    },
+    {
+      "title": "Log Aggregation with ELK Stack",
+      "skills": ["elasticsearch", "logstash", "kibana", "devops", "monitoring"],
+      "description": "Aggregate and visualize application logs using the Elasticsearch, Logstash, Kibana stack."
+    }
   ],
   "backend_development": [
-    "Scalable REST API for Fintech",
-    "Microservices with gRPC and Protocol Buffers",
-    "GraphQL API for Content Aggregation",
-    "Authentication Service with OAuth2/JWT",
-    "Distributed Cache using Redis",
-    "Messaging Service with RabbitMQ",
-    "Payment Gateway Integration Module",
-    "Inventory Sync System",
-    "Notification Engine for Multi-channel",
-    "Search Engine using Elasticsearch",
-    "Rate Limiting and Throttling Layer",
-    "Database Sharding and Replication Strategy",
-    "Audit Logging Middleware",
-    "Webhook Handler for SaaS"
+    {
+      "title": "Scalable REST API for Fintech",
+      "skills": ["rest api", "python", "django", "postgresql", "authentication", "redis"],
+      "description": "Build a high-throughput REST API for a fintech platform with auth, rate-limiting, and caching."
+    },
+    {
+      "title": "Microservices with gRPC and Protocol Buffers",
+      "skills": ["microservices", "grpc", "python", "postgresql", "docker"],
+      "description": "Architect service-to-service communication using gRPC and protobuf contracts."
+    },
+    {
+      "title": "GraphQL API for Content Aggregation",
+      "skills": ["graphql", "nodejs", "mongodb", "rest api", "javascript"],
+      "description": "Build a GraphQL API that aggregates content from multiple data sources."
+    },
+    {
+      "title": "Authentication Service with OAuth2/JWT",
+      "skills": ["authentication", "oauth", "jwt", "python", "fastapi", "postgresql"],
+      "description": "Build a secure authentication microservice with OAuth2, JWT, and refresh token rotation."
+    },
+    {
+      "title": "Distributed Cache using Redis",
+      "skills": ["redis", "caching", "python", "backend development", "docker"],
+      "description": "Add Redis-based distributed caching to reduce database load in a REST API."
+    },
+    {
+      "title": "Messaging Service with RabbitMQ",
+      "skills": ["rabbitmq", "message queues", "python", "microservices", "docker"],
+      "description": "Build an async messaging service using RabbitMQ for decoupled microservices."
+    },
+    {
+      "title": "Database Sharding and Replication Strategy",
+      "skills": ["postgresql", "mysql", "sharding", "replication", "backend development"],
+      "description": "Design horizontal database sharding and read replicas for high-availability."
+    },
+    {
+      "title": "Search Engine using Elasticsearch",
+      "skills": ["elasticsearch", "python", "fastapi", "backend development", "indexing"],
+      "description": "Implement full-text search and faceted filtering using Elasticsearch in a REST API."
+    },
+    {
+      "title": "Rate Limiting and Throttling Layer",
+      "skills": ["redis", "python", "backend development", "api security", "fastapi"],
+      "description": "Add configurable rate-limiting middleware to protect APIs from abuse."
+    },
+    {
+      "title": "Webhook Handler for SaaS",
+      "skills": ["webhooks", "python", "fastapi", "postgresql", "backend development"],
+      "description": "Build a reliable webhook ingestion and retry system for third-party SaaS integrations."
+    }
   ],
   "frontend_development": [
-    "Micro-frontends Architecture for Large App",
-    "Complex Data Grid with Virtual Scrolling",
-    "Interactive Canvas with Drag-and-Drop",
-    "Design System Library for Multi-brand",
-    "Accessibility Audit and Remediation",
-    "State Management for Real-time App",
-    "SEO Optimization for Single Page Apps",
-    "Performance Profiling and Optimization",
-    "Themeable Design Tokens System",
-    "Multi-language (i18n) Dashboard",
-    "Real-time Visualization with D3.js",
-    "SVG Animation with GSAP",
-    "Web Performance Monitoring Dashboard",
-    "Offline-first PWA with Service Workers"
+    {
+      "title": "Design System Library for Multi-brand",
+      "skills": ["react", "typescript", "storybook", "design system", "css"],
+      "description": "Build a multi-brand design system with Storybook, React, and design tokens."
+    },
+    {
+      "title": "Micro-frontends Architecture for Large App",
+      "skills": ["react", "module federation", "webpack", "typescript", "micro-frontends"],
+      "description": "Architect an independently deployable micro-frontend system using Webpack Module Federation."
+    },
+    {
+      "title": "State Management for Real-time App",
+      "skills": ["redux", "react", "web sockets", "typescript", "javascript"],
+      "description": "Implement real-time UI state management with Redux and WebSocket integration."
+    },
+    {
+      "title": "Accessibility Audit and Remediation",
+      "skills": ["accessibility", "html", "css", "react", "wcag", "axe"],
+      "description": "Audit and remediate a web application for WCAG 2.1 AA compliance."
+    },
+    {
+      "title": "Offline-first PWA with Service Workers",
+      "skills": ["pwa", "service workers", "javascript", "react", "indexeddb"],
+      "description": "Build an offline-capable progressive web app with service workers and local storage."
+    },
+    {
+      "title": "Performance Profiling and Optimization",
+      "skills": ["web performance", "react", "lighthouse", "code splitting", "lazy loading"],
+      "description": "Profile and optimize a React application for Core Web Vitals and load performance."
+    },
+    {
+      "title": "Real-time Visualization with D3.js",
+      "skills": ["d3.js", "javascript", "data visualization", "svg", "react"],
+      "description": "Build interactive animated data visualizations using D3.js with React integration."
+    },
+    {
+      "title": "Themeable Design Tokens System",
+      "skills": ["css", "design system", "sass", "javascript", "react"],
+      "description": "Implement a flexible theming system using CSS custom properties and design tokens."
+    }
   ],
   "cybersecurity": [
-    "Penetration Testing of Web Application",
-    "Malware Analysis in Sandbox Environment",
-    "Intrusion Detection System (IDS)",
-    "Cryptography for Secure Communication",
-    "Identity Management System",
-    "Network Traffic Analysis for Threats",
-    "Reverse Engineering of IoT Firmware",
-    "Phishing Simulation and Training Tool",
-    "Security Information and Event Management",
-    "Zero Trust Architecture Implementation",
-    "Secure Boot and TPM Integration",
-    "Digital Forensics Tool for Disk Images",
-    "Android App Vulnerability Scanner",
-    "Code Security Auditor (SAST/DAST)"
+    {
+      "title": "Penetration Testing of Web Application",
+      "skills": ["penetration testing", "ethical hacking", "burp suite", "owasp", "python"],
+      "description": "Conduct full web application pentest covering injection, auth, and session attacks."
+    },
+    {
+      "title": "Intrusion Detection System",
+      "skills": ["network security", "python", "snort", "cybersecurity", "machine learning"],
+      "description": "Build a signature and anomaly-based IDS to detect network intrusions."
+    },
+    {
+      "title": "Malware Analysis in Sandbox Environment",
+      "skills": ["malware analysis", "reverse engineering", "ghidra", "cybersecurity", "python"],
+      "description": "Analyze malware samples in an isolated sandbox using static and dynamic techniques."
+    },
+    {
+      "title": "Zero Trust Architecture Implementation",
+      "skills": ["zerotrust", "iam", "cybersecurity", "cloud security", "python"],
+      "description": "Design and implement a zero-trust network model with identity-aware access controls."
+    },
+    {
+      "title": "Digital Forensics Tool for Disk Images",
+      "skills": ["digital forensics", "python", "cybersecurity", "file systems"],
+      "description": "Build a disk forensics tool to recover deleted files and analyze file system artifacts."
+    },
+    {
+      "title": "Phishing Simulation and Training Tool",
+      "skills": ["cybersecurity", "phishing", "python", "email", "security audit"],
+      "description": "Simulate phishing campaigns and measure employee click-through rates."
+    },
+    {
+      "title": "Security Information and Event Management",
+      "skills": ["siem", "log analysis", "python", "cybersecurity", "elasticsearch"],
+      "description": "Collect, correlate, and alert on security events using a custom SIEM system."
+    },
+    {
+      "title": "Code Security Auditor (SAST/DAST)",
+      "skills": ["sast", "dast", "python", "cybersecurity", "owasp", "static analysis"],
+      "description": "Build a code scanner that identifies security vulnerabilities using static and dynamic analysis."
+    }
   ],
   "mobile_development": [
-    "Social Networking App with Firebase",
-    "Fitness and Health Tracking with WearOS",
-    "Augmented Reality Navigation App",
-    "Cross-platform E-commerce with Flutter",
-    "On-demand Service App with Geofencing",
-    "Music Streaming with Offline Support",
-    "Educational App with Gamification",
-    "Expense Tracker with Receipt OCR",
-    "Real-time Multiplayer Game for Mobile",
-    "News Aggregator with Push Notifications",
-    "Event Management App with QR Codes",
-    "Language Learning App with Voice Recognition",
-    "Smart Home Control App",
-    "B2B CRM for Sales Teams"
-  ],
-  "game_development": [
-    "3D Platformer using Unreal Engine",
-    "Multiplayer Battle Arena with Unity",
-    "Physics-driven Puzzle Game",
-    "Procedural Terrain Generator",
-    "AI Agent for Strategy Games",
-    "VR Simulation for Medical Training",
-    "Graphics Shader Library for Stylized Art",
-    "Audio Engine for Dynamic Landscapes",
-    "Real-time Ray-traced Scene",
-    "Card Game with Complex Rules Engine",
-    "Space Exploration Sim with Orbital Physics",
-    "Fighting Game with Frame-perfect Inputs",
-    "2D Metroidvania with Pixel Art",
-    "Game Server Orchestrator"
-  ],
-  "embedded_systems": [
-    "RTOS-based Industrial Controller",
-    "Embedded Driver for Custom Hardware",
-    "IoT Smart Plug with Energy Monitoring",
-    "Low-power Weather Station with Solar",
-    "CAN Bus Monitor for Automotive",
-    "ARM Cortex firmware for Robotic Arm",
-    "Secure Boot for Embedded Processor",
-    "FPGA-based Image Filter",
-    "BLE Heart Rate Monitor",
-    "Touchscreen HMI for Industrial Ovens",
-    "Inter-processor Communication System",
-    "Digital Oscilloscope on Raspberry Pi",
-    "Drone Flight Controller Firmware",
-    "Embedded Voice Recognition Module"
-  ],
-  "blockchain": [
-    "Decentralized Marketplace Smart Contracts",
-    "Tokenized Real Estate Platform",
-    "Governance System for DAO",
-    "NFT Marketplace with Royalties",
-    "DeFi Yield Aggregator Protocol",
-    "Cross-chain Asset Bridge",
-    "Supply Chain Tracking on Blockchain",
-    "Privacy-preserving Vote System (ZKP)",
-    "Identity Management on Ethereum",
-    "Blockchain Explorer for Custom Chain",
-    "Automated Market Maker (AMM)",
-    "Staking Platform for Validator Nodes",
-    "In-game Asset Transfer Protocol",
-    "Web3 Wallet Integration SDK"
-  ],
-  "quantum_computing": [
-    "Quantum Circuit for Factoring Numbers",
-    "Quantum Key Distribution Simulation",
-    "Optimization using Quantum Annealing",
-    "Quantum Error Correction Code",
-    "Bell State Entanglement Simulation",
-    "Grover's Algorithm Search Tool",
-    "Hybrid Quantum-Classical Neural Network",
-    "Quantum Teleportation Protocol",
-    "Quantum Hardware Noise Simulator",
-    "Superposition Visualization Tool",
-    "Variational Quantum Eigensolver (VQE)",
-    "Quantum Random Number Generator",
-    "Shor's Algorithm for Elliptic Curves",
-    "Quantum Advantage Demonstration Model"
-  ],
-  "ui_ux_design": [
-    "Comprehensive User Research for FinTech",
-    "Atomic Design System for SaaS",
-    "Interactive Prototypes for Healthcare App",
-    "Usability Testing Suite for E-commerce",
-    "Inclusive Design and Accessibility Audit",
-    "Information Architecture for University Portal",
-    "Visual Brand Identity and Style Guide",
-    "Gamified User Experience Design",
-    "Conversion Rate Optimization (CRO) Study",
-    "Customer Journey Map for Luxury Retail",
-    "Emotional Design in Fitness Apps",
-    "Zero-UI Voice Design for Smart Speakers",
-    "Service Design for Hospital Check-in",
-    "Spatial UI for VR Workspaces"
-  ],
-  "enterprise_systems": [
-    "SAP ERP Integration for Manufacturing",
-    "Salesforce Automation and Customization",
-    "Business Process Re-engineering for Retail",
-    "Enterprise Content Management Solution",
-    "ITSM Implementation using ServiceNow",
-    "Business Intelligence Strategy for MNC",
-    "Audit Compliance Automation for Finance",
-    "CRM Strategy for Global Marketing",
-    "Master Data Management Implementation",
-    "Supply Chain Digital Twin",
-    "Predictive Maintenance for Enterprise Assets",
-    "Legacy System Modernization Plan",
-    "Inter-departmental Workflow Automation",
-    "Customer 360 View Dashboard"
-  ],
-  "robotics": [
-    "Autonomous Mobile Robot for Warehouses",
-    "Robotic Arm Control using inverse Kinematics",
-    "SLAM Implementation for Indoor Mavs",
-    "Visual Odometry for Rough Terrain",
-    "Deep Reinforcement Learning for Robot Gait",
-    "Collaborative Robot (Cobot) workspace safety",
-    "Swarm Intelligence for Search and Rescue",
-    "Teleoperation System with Haptic Feedback",
-    "Bipedal Robot Balancing Controller",
-    "UAV Path Planning in Dense Environments",
-    "Soft Robotics Design and Control",
-    "Agricultural Robot for Weed Detection",
-    "Humanoid Interaction Strategy",
-    "ROS2 Navigation Stack Integration"
-  ],
-  "iot": [
-    "Smart City Traffic Management System",
-    "IIoT Predictive Maintenance for Factories",
-    "Agricultural IoT Sensor Network",
-    "Smart Grid Energy Analytics",
-    "IoT-based Asset Tracking System",
-    "Patient Monitoring with Wearable Sensors",
-    "Smart Waste Management Solution",
-    "IoT Security Gateway for Home Devices",
-    "Connected Vehicle Fleet Management",
-    "Fleet Fuel Efficiency Monitoring",
-    "Environmental Monitoring for Smart Buildings",
-    "Edge AI for IoT Camera Feed",
-    "Home Automation Controller (Open Source)",
-    "Condition Monitoring for Remote Wind Turbines"
+    {
+      "title": "Cross-platform E-commerce App with Flutter",
+      "skills": ["flutter", "dart", "firebase", "mobile development", "rest api"],
+      "description": "Build a full-featured e-commerce mobile app with Flutter and Firebase backend."
+    },
+    {
+      "title": "Fitness and Health Tracking with Wearables",
+      "skills": ["android", "kotlin", "bluetooth le", "mobile development", "sensors"],
+      "description": "Track health metrics from wearable sensors and display insights in an Android app."
+    },
+    {
+      "title": "On-demand Service App with Geofencing",
+      "skills": ["react native", "geofencing", "maps api", "firebase", "mobile development"],
+      "description": "Build an Uber-like on-demand app with real-time tracking and geofencing triggers."
+    },
+    {
+      "title": "Educational App with Gamification",
+      "skills": ["flutter", "dart", "firebase", "gamification", "mobile development"],
+      "description": "Build a gamified learning app with quizzes, badges, and progress tracking."
+    },
+    {
+      "title": "Augmented Reality Navigation App",
+      "skills": ["ios", "arkit", "swift", "mobile development", "augmented reality"],
+      "description": "Overlay AR navigation directions onto the real world using ARKit on iOS."
+    },
+    {
+      "title": "Expense Tracker with Receipt OCR",
+      "skills": ["flutter", "ocr", "machine learning", "firebase", "mobile development"],
+      "description": "Scan receipts and auto-log expenses using OCR and on-device ML in Flutter."
+    },
+    {
+      "title": "Smart Home Control App",
+      "skills": ["react native", "iot", "mqtt", "mobile development", "firebase"],
+      "description": "Control IoT home devices remotely via a React Native app with MQTT protocol."
+    },
+    {
+      "title": "Language Learning App with Voice Recognition",
+      "skills": ["android", "kotlin", "speech recognition", "machine learning", "mobile development"],
+      "description": "Build a language learning app with real-time voice pronunciation feedback."
+    }
   ]
 }

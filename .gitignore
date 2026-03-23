@@ -1,14 +1,51 @@
-# Python
+# Python bytecode
 __pycache__/
 *.py[cod]
 *$py.class
-venv/
-.env
+*.pyo
 
-# Project Specific
+# Virtual environment (both naming conventions)
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Project-specific: uploads (keep folder, not contents)
+uploads/*
+!uploads/.gitkeep
 backend/uploads/*
 !backend/uploads/.gitkeep
+
+# Dev / debug / verification leftovers (never commit these)
+verify_*.py
+verify_*.txt
+verify_*.json
+calib_results.json
+output.txt
+find_dupes.py
+test_app.py
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
 
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Temp
+*.tmp
+*.bak
